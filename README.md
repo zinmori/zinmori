@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Ezechiel (aka BigZ) 👾👋
 
-<!--
-**zinmori/zinmori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Data Scientist | Full-Stack Developer | Computer Vision Explorer
 
-Here are some ideas to get you started:
+Welcome to my repository! As a software engineer based in Togo, I am passionate about extracting meaning from complex data and building modern web experiences. Whether I'm training Deep Learning models or coding dynamic interfaces, my goal is to bridge Artificial Intelligence and software development to push boundaries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+- 🔭 **Base of operations:** Currently working as a Data Scientist at the **Togo AI Lab**.
+- 🧠 **Research & Deep Learning:** I focus on **Computer Vision**  and **GeoAI**.
+- 💻 **Full-Stack Development:** I design and deploy robust applications using the **JavaScript/TypeScript** ecosystem (React, Next.js).
+- 🎓 **Education:** Bachelor’s degree in Software Engineering from the University of Lomé.
+
+---
+
+## 🛠️ Tech Stack & Arsenal
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <br>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <br>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <a href="https://bigz.dev">
+    <img src="https://github-stats-extended.vercel.app/api?username=zinmori&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  </a>
+  <a href="https://bigz.dev">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=zinmori&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  </a>
+</p>
+
+---
+
+## 📫 Ping Me
+
+Want to discuss Machine Learning, web development or research opportunities? Let's connect:
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://bigz.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezechiel-kokou-agban/)
