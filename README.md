@@ -11,7 +11,7 @@ Welcome to my repository! As a software engineer based in Togo, I am passionate 
 - 🔭 **Base of operations:** Currently working as a Data Scientist at the **Togo AI Lab**.
 - 🧠 **Research & Deep Learning:** I focus on **Computer Vision**  and **GeoAI**.
 - 💻 **Full-Stack Development:** I design and deploy robust applications using the **JavaScript/TypeScript** ecosystem (React, Next.js).
-- 🎓 **Education:** Bachelor’s degree in Software Engineering from the University of Lomé.
+- 🎓 **Education:** Pursuing MSc. Computer Science at Delhi Uninversity. BSc in Software Engineering from the University of Lomé.
 
 ---
 
